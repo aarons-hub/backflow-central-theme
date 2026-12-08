@@ -1,3 +1,3 @@
-# hydromet-theme
+# backflow-central-theme
 
-Custom WordPress block theme for the Hydromet website.
+Custom WordPress block theme for the Backflow Central website.
